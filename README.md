@@ -1,4 +1,4 @@
-GenAI-Learning
+# GenAI-Learning: Logging my learnings & notes
 
 A hands-on learning log documenting what I am building and learning in Generative AI, Retrieval-Augmented Generation (RAG), and agentic LLM workflows.
 Each folder captures a specific concept, experiment, or milestone as I progress from foundational pipelines to production-ready systems.
